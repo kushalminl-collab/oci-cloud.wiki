@@ -1,7 +1,3 @@
-----
-welcome to cloud
-----
-
 # what is cloud
 # type of cloud
 # cloud learning 
